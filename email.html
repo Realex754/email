@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; padding: 20px; }
+    
+    .email-container {
+        max-width: 600px;
+        margin: auto;
+        background: white;
+        border: 1px solid #dcdcdc;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        overflow: hidden;
+    }
+
+    .email-header {
+        background-color: #f8f9fa;
+        padding: 15px 20px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .subject {
+        font-size: 1.1em;
+        font-weight: bold;
+        color: #202124;
+        margin-bottom: 8px;
+    }
+
+    .meta-info {
+        display: flex;
+        align-items: center;
+        font-size: 0.85em;
+        color: #5f6368;
+    }
+
+    .avatar {
+        width: 40px;
+        height: 40px;
+        background-color: #0078d4;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        margin-right: 12px;
+    }
+
+    .sender-details { flex-grow: 1; }
+    .sender-name { font-weight: bold; color: #333; }
+    .email-date { font-size: 0.9em; color: #777; }
+
+    .email-body {
+        padding: 25px 20px;
+        line-height: 1.6;
+        color: #3c4043;
+        font-size: 0.95em;
+    }
+
+    .email-footer {
+        padding: 0 20px 20px 20px;
+        border-top: 1px solid #f1f1f1;
+        font-size: 0.9em;
+        color: #777;
+    }
+
+    .signature {
+        margin-top: 20px;
+        color: #555;
+        border-left: 2px solid #0078d4;
+        padding-left: 10px;
+    }
+
+    .highlight {
+        background-color: #fff9c4; /* Très léger surlignage pour l'indice */
+        padding: 2px 4px;
+        border-radius: 3px;
+    }
+</style>
+</head>
+<body>
+
+<div class="email-container">
+    <div class="email-header">
+        <div class="subject">RE: Candidatures - Assistant Comptable</div>
+        <div class="meta-info">
+            <div class="avatar">JM</div>
+            <div class="sender-details">
+                <span class="sender-name">Jean-Marc Dupuis</span> &lt;jm.dupuis@entreprise.fr&gt;<br>
+                <span>À : Laurence Meyer &lt;l.meyer@entreprise.fr&gt;</span>
+            </div>
+            <div class="email-date">Aujourd'hui, 10:42</div>
+        </div>
+    </div>
+
+    <div class="email-body">
+        <p>Bonjour Laurence,</p>
+        
+        <p>Je reviens vers toi concernant les derniers dossiers que nous avons reçus pour le poste en comptabilité.</p>
+        
+        <p>J'ai commencé à passer les appels pour les contrôles de référence ce matin. C'est une étape cruciale pour confirmer la stabilité des candidats que nous avons retenus.</p>
+        
+        <p><strong>Dès que les références seront validées, je donne mon feu vert</strong> pour l'envoi du contrat.</p>
+        
+        <p>On se fait un point de situation en fin de journée ?</p>
+        
+        <p>Bien à toi,</p>
+
+        <div class="signature">
+            <strong>Jean-Marc Dupuis</strong><br>
+            Responsable Administratif et Financier<br>
+            Tél : 01 45 88 00 12
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
